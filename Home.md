@@ -5,6 +5,7 @@ Instructions:
         
    
 ![interface1](https://github.com/teemuk2/https://github.com/Romppa95/donut/account.PNG)
+![interface1](https://github.com/Romppa95/donut/blob/ffb375872bbccf66bb466089d43fa320e752b22c/account.PNG)
 
 This application functions as a online donut store.
 
