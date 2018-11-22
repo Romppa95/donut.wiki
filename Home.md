@@ -2,6 +2,10 @@ Welcome to the donut wiki!
 
 Instructions:
 
+        
+   
+![interface1](https://github.com/teemuk2/https://github.com/Romppa95/donut/account.PNG)
+
 This application functions as a online donut store.
 
 The first page you see is a log in page. You can choose to sign up if you do not have an account by clicking the link that says sign up.
